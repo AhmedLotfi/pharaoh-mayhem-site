@@ -33,6 +33,10 @@ h2 { color: var(--gold-light); font-size: 23px; margin: 34px 0 8px; }
 h3 { font-size: 18px; margin: 22px 0 4px; color: var(--cream); }
 p { margin: 0 0 12px; }
 .lead { font-size: 18px; text-align: center; color: #E9ECF7; margin: 18px auto 0; max-width: 600px; }
+.get { text-align: center; margin: 20px 0 0; }
+.get a { font: clamp(17px, 5.6vw, 21px)/1.15 "Lilita One", Impact, sans-serif; letter-spacing: .4px; text-decoration: none; color: #14162A;
+  background: linear-gradient(180deg, #A9E45B, #5FB32E); border: 2px solid #D6F7A6; border-radius: 999px; padding: 14px 28px; min-height: 52px;
+  display: inline-flex; align-items: center; box-shadow: 0 6px 18px rgba(0, 0, 0, .35); }
 .updated { color: var(--muted); font-size: 15px; margin-bottom: 22px; }
 .ui { font-family: "Lilita One", Impact, sans-serif; letter-spacing: .4px; color: var(--gold-light); }
 
